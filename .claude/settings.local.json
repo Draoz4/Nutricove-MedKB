@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm 2)",
+      "Bash(1:*)",
+      "Read(//c/Users/Fredster/Desktop/Nutricove.co/**)",
+      "Bash(npx create-next-app@latest nutricove-telehealth --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm)",
+      "Bash(npx create-next-app@latest nutricove-telehealth --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm --turbopack)",
+      "Bash(cp -r \"C:/Users/Fredster/Desktop/Nutricove.co/nutricove-telehealth/\"* \"C:/Users/Fredster/Desktop/Nutricove.co/Nutricove MedKB/\")",
+      "Bash(cp -r \"C:/Users/Fredster/Desktop/Nutricove.co/nutricove-telehealth/\".* \"C:/Users/Fredster/Desktop/Nutricove.co/Nutricove MedKB/\")",
+      "Bash(rsync -a --exclude='node_modules' --exclude='.next' --exclude='.git' . \"C:/Users/Fredster/Desktop/Nutricove.co/Nutricove MedKB/\")",
+      "Bash(for item:*)",
+      "Bash(do cp:*)",
+      "Bash(done)",
+      "Bash(cp -r public \"C:/Users/Fredster/Desktop/Nutricove.co/Nutricove MedKB/\")",
+      "Bash(cp -r src \"C:/Users/Fredster/Desktop/Nutricove.co/Nutricove MedKB/\")",
+      "Bash(rm -rf node_modules)",
+      "Bash(npm install:*)",
+      "mcp___21st-dev_magic__21st_magic_component_inspiration",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where npm:*)",
+      "mcp___21st-dev_magic__21st_magic_component_refiner",
+      "mcp__nanobanana-mcp__gemini_generate_image",
+      "Bash(npm run:*)",
+      "WebFetch(domain:nutricove.co)"
+    ]
+  }
+}
